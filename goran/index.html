@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Goran Bilić</title>
-<meta name="description" content="Goran Bilić – Sales Professional | AI Product Builder & Automation Specialist. Projekti koje sam napravio uz AI.">
+<meta name="description" content="Goran Bilić – Sales Professional | AI Product Builder & Automation Enthusiast. Projekti koje sam napravio uz AI.">
 <meta name="theme-color" content="#0E2419">
 
 <!-- Open Graph (kad pređeš na goranbilic.com, promeni adrese u ova dva reda) -->
 <link rel="canonical" href="https://16erac.com/goran">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Goran Bilić">
-<meta property="og:description" content="Sales Professional | AI Product Builder & Automation Specialist">
+<meta property="og:description" content="Sales Professional | AI Product Builder & Automation Enthusiast">
 <meta property="og:url" content="https://16erac.com/goran">
 <meta property="og:image" content="https://16erac.com/goran/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -57,7 +57,8 @@ img{max-width:100%;display:block}
 .name span{display:block}
 .photo{position:absolute;left:50%;bottom:0;z-index:2;height:calc(100% - var(--top) - var(--fs) * 1.62);width:auto;max-width:none;transform:translateX(-50%);-webkit-mask-image:linear-gradient(to bottom,#000 62%,transparent 92%);mask-image:linear-gradient(to bottom,#000 62%,transparent 92%)}
 .caption{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:56px clamp(20px,3vw,40px) 30px;background:linear-gradient(to top, rgba(10,28,19,.97) 55%, transparent)}
-.role{margin:0;font-weight:600;font-size:clamp(.95rem,1.1vw,1.0625rem);line-height:1.35;max-width:34ch}
+.role{margin:0;font-weight:600;font-size:clamp(.66rem,1.02vw,1.0625rem);line-height:1.35;white-space:nowrap}
+@media (max-width: 1180px){.role{font-size:clamp(.66rem,1.2vw,.9rem);font-variation-settings:"wdth" 86}}
 .place{margin:4px 0 16px;color:var(--muted);font-size:.9375rem}
 .links{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;font-weight:600;font-size:.875rem;line-height:1;text-decoration:none;border:1px solid var(--line);background:rgba(21,54,42,.7);transition:border-color .2s, background .2s}
@@ -152,6 +153,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.875rem}
   .content{padding-top:56px}
   .name{line-height:1.04}
   .caption{padding-left:16px;padding-right:16px}
+  .role{font-size:clamp(.62rem,3.05vw,.95rem);font-variation-settings:"wdth" 84}
   .links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
   .btn{justify-content:center;gap:6px;padding:11px 6px;font-size:.875rem;white-space:nowrap}
   .btn svg{width:15px;height:15px}
@@ -187,7 +189,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.875rem}
     <h1 class="name"><span>Goran</span><span>Bilić</span></h1>
     <img class="photo" src="/goran/goran.webp" alt="Goran Bilić" width="691" height="1154">
     <div class="caption">
-      <p class="role">Sales Professional | AI Product Builder &amp; Automation Specialist</p>
+      <p class="role">Sales Professional | AI Product Builder &amp; Automation Enthusiast</p>
       <p class="place" data-i18n="place">Subotica, Srbija</p>
       <div class="links">
         <a class="btn btn--main" id="mailBtn" href="mailto:bilic.goran7@gmail.com">
@@ -263,6 +265,24 @@ footer{margin-top:40px;color:var(--muted);font-size:.875rem}
    links: dugmad sa linkovima; status: internal | prototype | soon | video
    ============================================================ */
 const PROJECTS = [
+  {
+    name: "Pasta i Talija",
+    links: [{ url: "https://pasta-i-talija.vercel.app" }],
+    imgs: [
+      { f: "pasta.webp", sr: "Meni sa skrolovanjem kroz tanjire", en: "Scrolling plate menu" },
+      { f: "pasta-porudzbine.webp", sr: "Admin: koordinacija porudžbina", en: "Admin: order coordination" },
+      { f: "pasta-statistika.webp", sr: "Admin: statistika prodaje", en: "Admin: sales statistics" },
+      { f: "pasta-dostava.webp", sr: "Panel za dostavljače sa mapom grada", en: "Courier panel with a city map" }
+    ],
+    intro_sr: "Sajt za poručivanje za restoran iz Subotice, sa admin panelom za ceo tok porudžbine i posebnim panelom za dostavljače.",
+    intro_en: "An ordering site for a restaurant in Subotica, with an admin panel for the whole order flow and a separate panel for couriers.",
+    groups: [
+      { sr: "", en: "",
+        f_sr: ["Meni sa skrolovanjem kroz tanjire, izbor veličine i korpa", "Admin za koordinaciju porudžbina: od prijema i pripreme do kurira", "Statistika prodaje i praćenje dostavljača", "Panel za dostavljače sa mapom grada i aktivnim porudžbinama"],
+        f_en: ["A scrolling plate menu with size options and a cart", "Admin for coordinating orders: from acceptance and cooking to the courier", "Sales statistics and courier tracking", "A courier panel with a city map and active orders"] }
+    ],
+    tags: ["Supabase", "JavaScript", "Vercel"]
+  },
   {
     name: "16ERAC",
     links: [
